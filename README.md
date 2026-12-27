@@ -1,8 +1,11 @@
-# MyPortfolio
+# Maan Mittal's portfolio
 
-A collection of beginner-friendly projects exploring data analysis, automation, and interesting datasets.
+The source for my portfolio site: https://mmittal04.github.io/MyPortfolio/
 
-## Projects
+## What's here
 
-1. [Analysing Movie Ratings](01-analysing-movie-ratings/) — analysing movie ratings using web scraping techniques in R.
-2. [Weekly Digest Pipeline](02-weekly-digest-pipeline/) — an automated pipeline that pulls RSS feeds by topic, filters/summarizes them, and generates a weekly digest.
+- `index.html`: the homepage and the four project pages (FellowMates, Weekly Digest, Temu UX audit, and Client project)
+- `img/`: images used on the project pages
+- `digest/`: the reader that shows the latest Weekly Digest
+- `assets/`: my CV
+- [`02-weekly-digest-pipeline/`](02-weekly-digest-pipeline/): the Python pipeline that gathers, ranks, and summarises the news. It runs every Sunday through GitHub Actions.

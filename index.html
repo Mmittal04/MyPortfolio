@@ -247,7 +247,7 @@ function crowd(dt){const[x,w,h]=fit(cr),sp=spots(w,h);tick++;
  x.globalAlpha=1;if(mode===1){x.textAlign='center';x.textBaseline='middle';x.font='700 15px Overpass,sans-serif';for(const c of cen){x.fillStyle=ACC;dot(x,c[0],c[1],18);x.fillStyle='#0b2c2e';x.fillText(c[2]||'',c[0],c[1]+1)}}}
 function settle(){for(let i=0;i<220;i++)crowd(.016)}
 hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){const b=hero.getBoundingClientRect();ptr=[e.clientX-b.left,e.clientY-b.top]}});hero.addEventListener('pointerleave',()=>ptr=null);
-let auto=still?[]:[setTimeout(()=>setMode(1),6000),setTimeout(()=>setMode(2),13000)];
+let auto=still?[]:[setTimeout(()=>setMode(1),5000),setTimeout(()=>setMode(2),10000)];
 all('[data-m]').forEach(b=>b.onclick=()=>{auto.forEach(clearTimeout);setMode(+b.dataset.m)});
 
 /* the line down the page */

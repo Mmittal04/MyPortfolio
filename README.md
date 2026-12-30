@@ -4,7 +4,7 @@ The source for my portfolio site: https://mmittal04.github.io/MyPortfolio/
 
 ## What's here
 
-- `index.html`: the homepage and the four project pages (FellowMates, Weekly Digest, Temu UX audit, and Client project)
+- `index.html`: the homepage and the four project pages (FellowMates, Weekly Digest, Temu UX audit, and a brand and communications strategy project)
 - `img/`: images used on the project pages
 - `digest/`: the reader that shows the latest Weekly Digest
 - `assets/`: my CV

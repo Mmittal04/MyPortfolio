@@ -8,4 +8,4 @@ The source for my portfolio site: https://mmittal04.github.io/MyPortfolio/
 - `img/`: images used on the project pages
 - `digest/`: the reader that shows the latest Weekly Digest
 - `assets/`: my CV
-- [`02-weekly-digest-pipeline/`](02-weekly-digest-pipeline/): the Python pipeline that gathers, ranks, and summarises the news. It runs every Sunday through GitHub Actions.
+- [`weekly-digest-pipeline/`](weekly-digest-pipeline/): the Python pipeline that gathers, ranks, and summarises the news. It runs every Sunday through GitHub Actions.

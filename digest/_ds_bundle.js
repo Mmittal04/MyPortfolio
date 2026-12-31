@@ -908,7 +908,7 @@ function DigestApp() {
     style: {
       fontFamily: 'var(--font-mono)'
     }
-  }, "Generated from MyPortfolio / 02-weekly-digest-pipeline"))));
+  }, "Generated from MyPortfolio / weekly-digest-pipeline"))));
 }
 window.DigestApp = DigestApp;
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/DigestApp.jsx", error: String((e && e.message) || e) }); }

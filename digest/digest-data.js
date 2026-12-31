@@ -24,7 +24,7 @@
 const GITHUB_OWNER = 'Mmittal04';
 const GITHUB_REPO = 'MyPortfolio';
 const GITHUB_BRANCH = 'main';
-const DIGESTS_BASE_PATH = '02-weekly-digest-pipeline/digests';
+const DIGESTS_BASE_PATH = 'weekly-digest-pipeline/digests';
 
 /** One entry per topic, in the order they should appear as tabs. Slugs must
  * match the `slug:` values in the pipeline's config/topics.yaml exactly --
@@ -105,7 +105,7 @@ async function fetchRawMarkdown(downloadUrl) {
 // Markdown parsing
 //
 // Not a general-purpose Markdown parser -- this only understands the exact
-// template digest.py renders (see 02-weekly-digest-pipeline/src/digest.py).
+// template digest.py renders (see weekly-digest-pipeline/src/digest.py).
 // If that template's format ever changes, this parser needs to change with
 // it. Known assumption: article titles don't contain literal "]" and links
 // don't contain literal ")" -- true of every real digest so far.

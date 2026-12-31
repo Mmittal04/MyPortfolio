@@ -60,7 +60,7 @@ function DigestApp() {
   return /* @__PURE__ */ React.createElement("div", { style: { minHeight: "100vh", background: "var(--surface-page)" } }, /* @__PURE__ */ React.createElement(
     SiteHeader,
     {
-      right: /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: "var(--space-2)", alignItems: "center" } }, /* @__PURE__ */ React.createElement(Button, { variant: "ghost", size: "sm", onClick: refresh, iconLeft: /* @__PURE__ */ React.createElement("i", { "data-lucide": "rotate-cw", style: { width: 14, height: 14 } }) }, "Refresh"), /* @__PURE__ */ React.createElement("a", { href: "https://github.com/Mmittal04/MyPortfolio/tree/main/02-weekly-digest-pipeline", target: "_blank", rel: "noopener", style: { font: "var(--type-ui)", fontSize: "var(--text-xs)", color: "var(--text-secondary)" } }, "Source"))
+      right: /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: "var(--space-2)", alignItems: "center" } }, /* @__PURE__ */ React.createElement(Button, { variant: "ghost", size: "sm", onClick: refresh, iconLeft: /* @__PURE__ */ React.createElement("i", { "data-lucide": "rotate-cw", style: { width: 14, height: 14 } }) }, "Refresh"), /* @__PURE__ */ React.createElement("a", { href: "https://github.com/Mmittal04/MyPortfolio/tree/main/weekly-digest-pipeline", target: "_blank", rel: "noopener", style: { font: "var(--type-ui)", fontSize: "var(--text-xs)", color: "var(--text-secondary)" } }, "Source"))
     }
   ), /* @__PURE__ */ React.createElement("main", { style: { maxWidth: "var(--layout-max)", margin: "0 auto", padding: "var(--space-10) var(--layout-gutter) var(--space-24)" } }, /* @__PURE__ */ React.createElement("div", { style: { maxWidth: "var(--layout-reading)" } }, /* @__PURE__ */ React.createElement("h1", { style: { font: "var(--type-display)", fontSize: "var(--text-3xl)", color: "var(--text-primary)", margin: "0 0 var(--space-3)", letterSpacing: "var(--tracking-tight)" } }, "The week, summarised"), /* @__PURE__ */ React.createElement("p", { style: { font: "var(--type-body)", color: "var(--text-secondary)", margin: 0, maxWidth: "var(--measure-prose)" } }, "An automated pipeline reads the week's coverage across three topics, summarises each article, and pulls out the themes and entities that recur. Published every Sunday.")), topics.length > 0 && /* @__PURE__ */ React.createElement(TopicTabs, { topics, active: slug, onChange: setSlug, style: { marginTop: "var(--space-10)" } }), /* @__PURE__ */ React.createElement("div", { className: "cols", style: { display: "grid", gap: "var(--space-10)", alignItems: "start", marginTop: "var(--space-8)" } }, activeTopic && /* @__PURE__ */ React.createElement(
     DigestPanel,
@@ -77,7 +77,7 @@ function DigestApp() {
     font: "var(--type-ui)",
     fontSize: "var(--text-xs)",
     color: "var(--text-muted)"
-  } }, /* @__PURE__ */ React.createElement("span", null, "Maan's Weekly Digest"), /* @__PURE__ */ React.createElement("span", { style: { fontFamily: "var(--font-mono)" } }, "Generated from MyPortfolio / 02-weekly-digest-pipeline"))));
+  } }, /* @__PURE__ */ React.createElement("span", null, "Maan's Weekly Digest"), /* @__PURE__ */ React.createElement("span", { style: { fontFamily: "var(--font-mono)" } }, "Generated from MyPortfolio / weekly-digest-pipeline"))));
 }
 window.DigestApp = DigestApp;
 ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(DigestApp, null));
